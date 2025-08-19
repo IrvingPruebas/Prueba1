@@ -2,3 +2,9 @@ Tema 1. Git
 Tema 2. SVN
 Tema 3. Mercurial
 Tema 4. Monotene
+
+
+Requisitos para Residencias
+1.- Tener todas las materias cursadas.
+2.- Tener todos los créditos complementarios.
+3.- Tener liberado servicio social.
